@@ -1,27 +1,80 @@
-/* Portfolio content. Upload a replacement data.js from the Edit panel to publish changes. */
+/* Portfolio Studio: generated content. Upload this file to your GitHub repository root. */
 window.PORTFOLIO_DATA = {
-  name: "Alex Morgan",
-  role: "Designer & Creative Developer",
-  location: "Cape Town, South Africa",
-  tagline: "I turn complex ideas into delightful digital experiences.",
-  about: "I'm a multidisciplinary creator who blends thoughtful design with practical technology. I love shaping ideas into useful things and collaborating with ambitious teams.",
-  email: "hello@example.com",
-  phone: "+27 21 555 0100",
-  website: "https://example.com",
-  linkedin: "https://www.linkedin.com/",
-  github: "https://github.com/",
-  avatar: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=700&auto=format&fit=crop&q=85",
-  resume: "assets/cv-placeholder.txt",
-  availability: "Available for new opportunities",
-  skills: ["UI/UX Design", "Frontend Development", "Brand Identity", "Prototyping", "Accessibility", "Creative Direction"],
-  experience: [
-    {role:"Senior Product Designer", company:"Northstar Studio", period:"2023 – Present", description:"Lead design for accessible digital products and mentor a small cross-functional team."},
-    {role:"Digital Designer", company:"Paperplane Creative", period:"2020 – 2023", description:"Created brands, web experiences and design systems for growing businesses."}
+  "name": "JW",
+  "role": "Cybersecurity Analyst Student",
+  "location": "Bloemfontein, South Africa",
+  "tagline": "Projects, evidence of learning and career ambitions in Cybersecurity Analyst.",
+  "about": "I Study as A cybersecurity Analyst, Some of my work includes working with undisclosed companies doing Security checklists, threat monitoring, Threat analysis, Incident response,Reporting, and Network Security.",
+  "email": "jw.blignaut2007@gmail.com",
+  "phone": "0787126875",
+  "website": "",
+  "linkedin": "https://www.linkedin.com/in/jw-blignaut-9b5a613b0/",
+  "github": "https://github.com/JW-Blignaut",
+  "avatar": "assets/Profile1.jpeg",
+  "resume": "assets/cv-placeholder.txt",
+  "availability": "Open to internships, workplace experience and graduate opportunities",
+  "skills": [
+    "Threat analysis",
+    "Security monitoring",
+    "Incident response",
+    "Network security",
+    "Reporting"
   ],
-  education: [{degree:"BA, Visual Communication", institution:"Creative Arts Institute", period:"2017 – 2020"}],
-  projects: [
-    {title:"Orbit Finance", category:"Product Design", year:"2026", description:"A friendlier way to understand personal finances.", image:"https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=1200&auto=format&fit=crop&q=85", link:"https://example.com"},
-    {title:"Earthbound", category:"Brand Identity", year:"2025", description:"A visual identity inspired by a more sustainable future.", image:"https://images.unsplash.com/photo-1497366754035-f200968a6e72?w=1200&auto=format&fit=crop&q=85", link:"https://example.com"},
-    {title:"Frame / Form", category:"Web Development", year:"2025", description:"An immersive portfolio for a contemporary artist.", image:"https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?w=1200&auto=format&fit=crop&q=85", link:"https://example.com"}
-  ]
+  "experience": [
+    {
+      "role": "Student Project Contributor",
+      "company": "Blaze Web Works",
+      "period": "2026",
+      "description": "Created Security checklists, along with Threat analysis, Network security, Incident response, Security Monitoring and Reporting"
+    }
+  ],
+  "education": [
+    {
+      "degree": "Cybersecurity Analyst (in progress)",
+      "institution": "CTU Training Solutions",
+      "period": "Feb 2026 - June 2026"
+    },
+    {
+      "degree": "ComptiaSec+",
+      "institution": "Selfstudy",
+      "period": "Oct 26 - present"
+    }
+  ],
+  "projects": [
+    {
+      "title": "Security Operations Simulation",
+      "category": "IT & Software · Example Project 1",
+      "year": "Example",
+      "description": "Illustrative coursework idea only — replace with your actual project objectives, your contribution, process, results and evidence.",
+      "image": "assets/project.svg",
+      "tools": "Threat analysis · Security monitoring · Incident response",
+      "process": "Problem → planning → development → testing → reflection",
+      "gallery": [],
+      "link": ""
+    },
+    {
+      "title": "Vulnerability Assessment Report",
+      "category": "IT & Software · Example Project 2",
+      "year": "Example",
+      "description": "Illustrative coursework idea only — replace with your actual project objectives, your contribution, process, results and evidence.",
+      "image": "assets/project.svg",
+      "tools": "Threat analysis · Security monitoring · Incident response",
+      "process": "Problem → planning → development → testing → reflection",
+      "gallery": [],
+      "link": ""
+    },
+    {
+      "title": "Incident Response Playbook",
+      "category": "IT & Software · Example Project 3",
+      "year": "Example",
+      "description": "Illustrative coursework idea only — replace with your actual project objectives, your contribution, process, results and evidence.",
+      "image": "assets/project.svg",
+      "tools": "Threat analysis · Security monitoring · Incident response",
+      "process": "Problem → planning → development → testing → reflection",
+      "gallery": [],
+      "link": ""
+    }
+  ],
+  "courseId": "cybersecurity-analyst",
+  "theme": "ctu-cybersecurity-analyst"
 };
